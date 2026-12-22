@@ -12,7 +12,7 @@ vi.mock('../src/services/firebase', () => ({
 
 import {
   createComplaintRecord,
-  updateComplaintStatusFirestore,
+  updateComplaintStatusFirestore, 
   getLocalComplaints
 } from '../src/services/complaintsService';
 
