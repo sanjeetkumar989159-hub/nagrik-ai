@@ -5,7 +5,7 @@ import {
   extractCivicEntities,
   detectLanguage,
   processAssistantTurn
-} from '../src/services/civicAssistantEngine';
+} from '../src/services/civicAssistantEngine'; 
 import { analyzeCivicIssue } from '../src/services/aiClassifier';
 
 describe('NAGRIK AI Civic Classifier & Assistant Engine', () => {
