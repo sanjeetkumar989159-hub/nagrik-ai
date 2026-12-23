@@ -7,7 +7,7 @@ vi.mock('../src/services/firebase', () => ({
   db: null,
   storage: null,
   firebaseConfig: {},
-  isFirebaseConfigured: () => false
+  isFirebaseConfigured: () => false 
 }));
 
 import {
