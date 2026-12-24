@@ -2,7 +2,7 @@ import { describe, it, expect, vi } from 'vitest';
 
 // Run integration workflow deterministically without live network Firestore calls
 vi.mock('../src/services/firebase', () => ({
-  app: null,
+  app: null, 
   auth: null,
   db: null, 
   storage: null,
