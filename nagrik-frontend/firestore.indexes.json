@@ -3,7 +3,7 @@
     {
       "collectionGroup": "complaints",
       "queryScope": "COLLECTION",
-      "fields": [
+      "fields": [ 
         { "fieldPath": "userId", "order": "ASCENDING" },
         { "fieldPath": "createdAt", "order": "DESCENDING" }
       ]
